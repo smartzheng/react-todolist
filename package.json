@@ -4,7 +4,7 @@
   "private": true,
   "dependencies": {
     "@types/react": "^16.8.22",
-    "axios": "^0.32.0",
+    "axios": "^0.36.0",
     "prop-types": "latest",
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
@@ -45,7 +45,8 @@
     "selfsigned": {
       "node-forge": "^1.4.1"
     },
-    "websocket-driver": "~0.8.3"
+    "websocket-driver": "~0.8.3",
+    "underscore": "^1.13.8"
   },
   "resolutions": {
     "react-scripts/@svgr/webpack": "6.5.1",
@@ -53,6 +54,7 @@
     "**/selfsigned/node-forge": "^1.4.1",
     "**/browserslist": "^4.28.7",
     "**/@istanbuljs/load-nyc-config/js-yaml": "^3.15.2",
-    "**/sockjs/websocket-driver": "~0.8.3"
+    "**/sockjs/websocket-driver": "~0.8.3",
+    "**/underscore": "^1.13.8"
   }
 }
